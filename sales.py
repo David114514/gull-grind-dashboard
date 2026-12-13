@@ -85,7 +85,7 @@ def store_results(frame, previous, measure):
 
 def period_start(dates, grain):
     if grain == "Weekly":
-        return dates - pd.to_timedelta(dates.dt.weekday, unit="D")
+        return dates - pd.to_timedelta(dates.dt.day_of_week, unit="D")
     if grain == "Monthly":
         return dates.dt.to_period("M").dt.start_time
     return dates

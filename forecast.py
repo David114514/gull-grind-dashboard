@@ -49,7 +49,7 @@ def predictors(frame, store, last_year):
         x["Downtown shift"] = (date >= "2024-10-01").astype(float)
     if store == "S05":
         x["Opening months"] = (date < "2024-08-01").astype(float)
-    categories = pd.DataFrame({"Weekday": date.dt.weekday, "Month": date.dt.month})
+    categories = pd.DataFrame({"Weekday": date.dt.day_of_week, "Month": date.dt.month})
     if store == "S04":
         categories["Campus"] = frame.brock_session
     dummies = pd.get_dummies(categories, columns=list(categories), drop_first=True, dtype=float)
