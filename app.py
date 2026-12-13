@@ -24,7 +24,6 @@ st.html("""
               padding: 12px 17px; border-radius: 0 8px 8px 0; line-height: 1.5;}
     [data-testid="stMetricValue"] {font-variant-numeric: tabular-nums; font-size: clamp(1.3rem, 2vw, 1.9rem);}
     [data-testid="stMetricLabel"] {font-weight: 600;}
-    @media (prefers-color-scheme: dark) {.eyebrow {color: #56bfa5;}}
 </style>
 """)
 

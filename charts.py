@@ -44,7 +44,7 @@ def show(fig, title, caption, horizontal, vertical, height=355, *, date_axis=Fal
     fig.update_xaxes(title_text=horizontal, showgrid=False, automargin=True,
                      type="date" if date_axis else None, zeroline=False)
     fig.update_yaxes(title_text=vertical, gridcolor="#E3EBEA", automargin=True,
-                     rangemode="tozero", tickformat=",.5~g", zerolinecolor="#D0DEDD")
+                     rangemode="tozero", tickformat=",.2~f", zerolinecolor="#D0DEDD")
     st.plotly_chart(fig, theme=None, config={"displayModeBar": False, "scrollZoom": False})
     st.caption(caption)
 
